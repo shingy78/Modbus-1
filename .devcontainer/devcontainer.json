@@ -1,0 +1,17 @@
+{
+  "name": "Atelier 2 - Prendre la main",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "containerEnv": { "TZ": "CET-1CEST,M3.5.0,M10.5.0/3" },
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "Mini-usine", "onAutoForward": "notify" },
+    "5020": { "label": "Automate (Modbus)", "onAutoForward": "ignore" }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "files.autoSave": "afterDelay"
+      }
+    }
+  }
+}
